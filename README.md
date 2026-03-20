@@ -1,41 +1,15 @@
-# AI Search Visibility Skill for Claude Code
+# AI Search Visibility Skill (Archived)
 
-A comprehensive Claude Code skill covering all 13 disciplines of AI search visibility optimization.
+This skill has been split into two focused skills:
 
-## What's Included
+## Replacements
 
-- **13 AI Search Disciplines:** SEO, AEO, GEO, LLMO, AIVO, Entity SEO, Semantic SEO, Reddit, AI Overviews, ChatGPT/Perplexity, Voice Search, Visual Search, AI Local SEO
-- **17 Reference Files:** Deep-dive guides for each discipline
-- **Prioritization Matrices:** Which disciplines matter most for SaaS, Healthcare, E-commerce, Local Services, and PE-backed companies
-- **Citation Statistics:** Data-backed insights with sources
+| Skill | Focus | Repo |
+|-------|-------|------|
+| **ai-seo-skill** | Traditional SEO: Google, Bing, YouTube, App Stores, Marketplaces (13 disciplines) | [attainmentlabs/ai-seo-skill](https://github.com/attainmentlabs/ai-seo-skill) |
+| **ai-search-optimization-skill** | AI Citations: ChatGPT, Perplexity, Claude, AI Agents (8 disciplines) | [attainmentlabs/ai-search-optimization-skill](https://github.com/attainmentlabs/ai-search-optimization-skill) |
 
-## Installation
-
-1. Download `SKILL.md` and the `references` folder
-2. Drag and drop into Claude (Desktop app, VS Code, Cursor, or Terminal)
-3. Tell Claude: "Install this skill"
-4. Invoke with `/ai-search-visibility`
-
-## Usage
-
-```
-/ai-search-visibility
-```
-
-Then ask Claude anything:
-- "Audit this blog post for AI search visibility"
-- "What disciplines should a SaaS prioritize?"
-- "Optimize this page for ChatGPT citations"
-
-## Key Statistics
-
-- **40.1%** of AI citations come from Reddit
-- **87%** of ChatGPT citations match Bing's top 10
-- **1,300%** increase in agentic AI traffic in 2025
-
-## License
-
-Free to use and modify.
+Together they cover all 21 disciplines from the original skill, with better triggering and more focused guidance.
 
 ## Author
 
